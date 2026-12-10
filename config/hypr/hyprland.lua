@@ -3,7 +3,10 @@ hl.monitor({
 	output = "DP-1",
 	mode = "3440x1440@144",
 	--mode = "preferred",
-	position = "auto",
+	-- Pin at 0x0 (not "auto"): the layout origin must be 0,0 or Sunshine's absolute
+	-- mouse coords land on the wrong monitor. The gap before HDMI-A-1 at 10000x0
+	-- also stops the physical mouse from wandering onto the dummy screen.
+	position = "0x0",
 	scale = 1,
 })
 

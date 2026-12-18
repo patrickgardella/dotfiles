@@ -7,7 +7,7 @@ All clients should use the two Pi-hole servers as their DNS resolvers.
 | Server    | IPv4            | IPv6                                      |
 |-----------|-----------------|-------------------------------------------|
 | Primary   | `192.168.4.53`  | `fdd9:6250:9437:1:12ff:e0ff:fec3:ba65`    |
-| Secondary | `192.168.4.153` | `fdd9:6250:9437:1:daee:cff9:5e83:6ac5`    |
+| Secondary | `` | `fdd9:6250:9437:1:daee:cff9:5e83:6ac5`    |
 
 Use only these ULA (`fdd9:`) addresses for IPv6. The `2600:` global addresses
 on both hosts are temporary and rotate, and the primary also carries a

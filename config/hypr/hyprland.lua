@@ -27,21 +27,18 @@ hl.workspace_rule({ workspace = "5", monitor = "DP-1", default = true })
 hl.on("hyprland.start", function()
 	-- hl.exec_cmd("waybar")
 	hl.exec_cmd("systemctl --user restart waybar.service")
-	hl.exec_cmd("openrgb --server --startminimized --noautoconnect")
 	hl.exec_cmd("hyprpaper")
 	hl.exec_cmd("hypridle")
 	hl.exec_cmd("nm-applet")
 	hl.exec_cmd("/usr/lib/hyprpolkitagent/hyprpolkitagent")
 	hl.exec_cmd(os.getenv("HOME") .. "/.config/hypr/scripts/wallpaper-cycle.sh")
 	hl.exec_cmd("mako")
-	hl.exec_cmd("flatpak run com.core447.StreamController -b")
-	hl.exec_cmd("/opt/1Password/1password --silent")
 	hl.exec_cmd("gnome-keyring-daemon --start --components=secrets")
 	hl.exec_cmd("udiskie --automount --notify --tray")
 	-- Start with focus on the physical monitor, not the dummy HDMI one
 	-- (otherwise launched windows open on a screen nobody can see).
 	hl.exec_cmd([[hyprctl dispatch 'hl.dsp.focus({ monitor = "DP-1" })']])
-	hl.exec_cmd("sunshine")
+	-- hl.exec_cmd("sunshine")
 end)
 
 -- Input

@@ -53,7 +53,7 @@
       if: "command -v wget >/dev/null 2>&1"
 
     # Cross-platform tools (no guard needed)
-    ~/.vale.ini: vale.ini
+    ~/.vale.ini: vale-config.ini
     ~/.config/starship.toml: config/starship.toml
     ~/.config/starship: config/starship
     ~/.config/mako: config/mako

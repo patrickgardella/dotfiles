@@ -52,9 +52,10 @@ starship_precmd_user_func="set_win_title"
 eval "$(starship init zsh)"
 
 # Configure 1password cli completion
-if (( $+commands[op] )); then
+ if (( $+commands[op] )) && op --version &>/dev/null; then
     eval "$(op completion zsh)"; compdef _op op
 fi
+
 
 # Configure tms cli completion
 if (( $+commands[tms] )); then

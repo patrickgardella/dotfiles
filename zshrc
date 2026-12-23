@@ -144,3 +144,6 @@ fi
 if [ -f "$HOME/.zshrc.local" ]; then
   source "$HOME/.zshrc.local"
 fi
+
+# bun completions
+[ -s "/Users/patrick.gardella/.bun/_bun" ] && source "/Users/patrick.gardella/.bun/_bun"
